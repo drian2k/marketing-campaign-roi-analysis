@@ -2,7 +2,6 @@
 
 An end-to-end marketing analytics project testing whether campaign spend was being allocated efficiently across channels, campaign types, and brands for three beauty e-commerce companies - using SQL, Python, and Power BI to run a rigorous, honest audit rather than assume a conclusion.
 
-**[Add your Power BI screenshot or dashboard walkthrough video link here]**
 
 ---
 
